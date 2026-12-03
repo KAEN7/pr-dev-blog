@@ -74,3 +74,7 @@ skills/pr-dev-blog/
     ├── decision-note.md             결정 기록 형식
     └── redaction-checklist.md       비식별 점검표
 ```
+
+## 라이선스
+
+MIT
